@@ -8,7 +8,7 @@ import lombok.Setter;
 @Getter
 public abstract class Drone {
     private final String id;
-    @Setter(value = AccessLevel.PROTECTED)
+    @Setter
     private DroneStatus status;
     private final double maxPayloadKg;
 

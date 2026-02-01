@@ -1,4 +1,9 @@
 package edu.narxoz.galactic.dispatcher;
 
-public class Result {
+import java.util.Objects;
+
+public record Result(boolean ok, String reason) {
+    public Result{
+        if(!(ok || reason.isEmpty()) || (ok && reason.isEmpty())) throw new IllegalStateException();
+    }
 }
