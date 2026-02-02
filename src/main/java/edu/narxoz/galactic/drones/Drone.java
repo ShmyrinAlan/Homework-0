@@ -1,7 +1,5 @@
 package edu.narxoz.galactic.drones;
 
-
-import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
 
